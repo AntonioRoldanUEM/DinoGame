@@ -124,6 +124,8 @@ public class DinoGame : MonoBehaviour
                     {
                         muerto = true;
                         gameOverScreen.SetActive(true);
+
+                        dino.GetComponent<Animator>().SetBool("muerto", muerto);
                     }
 
                     if (cosas[i].transform.position.x < -15f)
