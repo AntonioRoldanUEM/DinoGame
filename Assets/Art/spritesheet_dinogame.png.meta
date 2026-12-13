@@ -1,0 +1,743 @@
+fileFormatVersion: 2
+guid: 45527d46d1689ad4192e8329af88d33c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5376269527693436542
+    second: spritesheet_dinogame_0
+  - first:
+      213: 2517274343283897872
+    second: spritesheet_dinogame_1
+  - first:
+      213: 8926311265437675197
+    second: spritesheet_dinogame_2
+  - first:
+      213: -863047887812902062
+    second: spritesheet_dinogame_3
+  - first:
+      213: 5793311199437786019
+    second: spritesheet_dinogame_4
+  - first:
+      213: -2255422167696894573
+    second: spritesheet_dinogame_5
+  - first:
+      213: 1732008357371082036
+    second: spritesheet_dinogame_6
+  - first:
+      213: 5025174740913186501
+    second: spritesheet_dinogame_7
+  - first:
+      213: 1612603941854385700
+    second: spritesheet_dinogame_8
+  - first:
+      213: 6689313476510174285
+    second: spritesheet_dinogame_9
+  - first:
+      213: 8837953969650788206
+    second: spritesheet_dinogame_10
+  - first:
+      213: 5413846796547477915
+    second: spritesheet_dinogame_11
+  - first:
+      213: 7753771275305084197
+    second: spritesheet_dinogame_12
+  - first:
+      213: 2728769050475031176
+    second: spritesheet_dinogame_13
+  - first:
+      213: 2330256175403360211
+    second: spritesheet_dinogame_14
+  - first:
+      213: 3122961597911673545
+    second: spritesheet_dinogame_15
+  - first:
+      213: 2893228386476021089
+    second: spritesheet_dinogame_16
+  - first:
+      213: 5550928621342250968
+    second: spritesheet_dinogame_17
+  - first:
+      213: 5099073157473384571
+    second: spritesheet_dinogame_18
+  - first:
+      213: 7053600632321356991
+    second: spritesheet_dinogame_19
+  - first:
+      213: 9122109697224313397
+    second: spritesheet_dinogame_20
+  - first:
+      213: -470902285422297976
+    second: spritesheet_dinogame_21
+  - first:
+      213: 4903293404408951783
+    second: spritesheet_dinogame_22
+  - first:
+      213: 8892657366822467974
+    second: spritesheet_dinogame_23
+  - first:
+      213: 89895601132740456
+    second: spritesheet_dinogame_24
+  - first:
+      213: 1193497076591229269
+    second: spritesheet_dinogame_25
+  - first:
+      213: -4798528627211763779
+    second: spritesheet_dinogame_26
+  - first:
+      213: -2505380161833021876
+    second: spritesheet_dinogame_27
+  - first:
+      213: -5677348081592428024
+    second: spritesheet_dinogame_28
+  - first:
+      213: -5015457507507851098
+    second: spritesheet_dinogame_29
+  - first:
+      213: -2018023549673081952
+    second: spritesheet_dinogame_30
+  - first:
+      213: 6778660869402946882
+    second: spritesheet_dinogame_31
+  - first:
+      213: 3892356247643250371
+    second: spritesheet_dinogame_32
+  - first:
+      213: -6211719960607077407
+    second: spritesheet_dinogame_33
+  - first:
+      213: 8224755264063388371
+    second: spritesheet_dinogame_34
+  - first:
+      213: -4676775917835783879
+    second: spritesheet_dinogame_35
+  - first:
+      213: 474557741371452167
+    second: spritesheet_dinogame_36
+  - first:
+      213: -2791234897482054395
+    second: spritesheet_dinogame_37
+  - first:
+      213: 4921877075818812844
+    second: spritesheet_dinogame_38
+  - first:
+      213: -7943292501629933193
+    second: spritesheet_dinogame_39
+  - first:
+      213: -8863136349681622168
+    second: spritesheet_dinogame_40
+  - first:
+      213: 4246590752573265566
+    second: spritesheet_dinogame_41
+  - first:
+      213: 7840612370847996028
+    second: spritesheet_dinogame_42
+  - first:
+      213: 1162451352989046088
+    second: spritesheet_dinogame_43
+  - first:
+      213: 940771389270315056
+    second: spritesheet_dinogame_44
+  - first:
+      213: -7420636483987257570
+    second: spritesheet_dinogame_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spritesheet_dinogame_0
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 63
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e76ace696a85c9a40800000000000000
+      internalID: 5376269527693436542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_dinogame_1
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 84
+        width: 48
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01634a99da72fe220800000000000000
+      internalID: 2517274343283897872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_dinogame_2
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 57
+        width: 46
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbeeaf26dc0a0eb70800000000000000
+      internalID: 8926311265437675197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_dinogame_3
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 63
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253c2c6c486d504f0800000000000000
+      internalID: -863047887812902062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_dinogame_4
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 48
+        width: 49
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab08c377d9f56050800000000000000
+      internalID: 5793311199437786019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_dinogame_5
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 48
+        width: 49
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39592ebfc7123b0e0800000000000000
+      internalID: -2255422167696894573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_dinogame_6
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 48
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4357c19ac64590810800000000000000
+      internalID: 1732008357371082036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_dinogame_7
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 51
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c665666dc10db540800000000000000
+      internalID: 5025174740913186501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_dinogame_8
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 0
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42610adbdbe116610800000000000000
+      internalID: 1612603941854385700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_dinogame_15
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 74
+        width: 191
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca26b2f60df65b20800000000000000
+      internalID: 3122961597911673545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_dinogame_34
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 51
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dab5070653342270800000000000000
+      internalID: 8224755264063388371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_dinogame_35
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 51
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 931fb43d411c81fb0800000000000000
+      internalID: -4676775917835783879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_dinogame_36
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 51
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b6bdf50c7f59600800000000000000
+      internalID: 474557741371452167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_dinogame_37
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 51
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50588ea36aa8349d0800000000000000
+      internalID: -2791234897482054395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_dinogame_38
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 51
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5915c8f150e4440800000000000000
+      internalID: 4921877075818812844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_dinogame_39
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 51
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779e25d1e81c3c190800000000000000
+      internalID: -7943292501629933193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_dinogame_40
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 51
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 863ef59e270dff480800000000000000
+      internalID: -8863136349681622168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_dinogame_41
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 33
+        width: 1202
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9696914acbeeea30800000000000000
+      internalID: 4246590752573265566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_dinogame_46
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 57
+        width: 46
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac8b7b85fd89b3c4ca2d76a33cc0184f
+      internalID: -1045483374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spritesheet_dinogame_47
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 63
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4f87900c9e7ff54b95240893306a862
+      internalID: 188890331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1b6b19cd9cefa214eafceeb68102924b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      spritesheet_dinogame_0: 5376269527693436542
+      spritesheet_dinogame_1: 2517274343283897872
+      spritesheet_dinogame_10: 8837953969650788206
+      spritesheet_dinogame_11: 5413846796547477915
+      spritesheet_dinogame_12: 7753771275305084197
+      spritesheet_dinogame_13: 2728769050475031176
+      spritesheet_dinogame_14: 2330256175403360211
+      spritesheet_dinogame_15: 3122961597911673545
+      spritesheet_dinogame_16: 2893228386476021089
+      spritesheet_dinogame_17: 5550928621342250968
+      spritesheet_dinogame_18: 5099073157473384571
+      spritesheet_dinogame_19: 7053600632321356991
+      spritesheet_dinogame_2: 8926311265437675197
+      spritesheet_dinogame_20: 9122109697224313397
+      spritesheet_dinogame_21: -470902285422297976
+      spritesheet_dinogame_22: 4903293404408951783
+      spritesheet_dinogame_23: 8892657366822467974
+      spritesheet_dinogame_24: 89895601132740456
+      spritesheet_dinogame_25: 1193497076591229269
+      spritesheet_dinogame_26: -4798528627211763779
+      spritesheet_dinogame_27: -2505380161833021876
+      spritesheet_dinogame_28: -5677348081592428024
+      spritesheet_dinogame_29: -5015457507507851098
+      spritesheet_dinogame_3: -863047887812902062
+      spritesheet_dinogame_30: -2018023549673081952
+      spritesheet_dinogame_31: 6778660869402946882
+      spritesheet_dinogame_32: 3892356247643250371
+      spritesheet_dinogame_33: -6211719960607077407
+      spritesheet_dinogame_34: 8224755264063388371
+      spritesheet_dinogame_35: -4676775917835783879
+      spritesheet_dinogame_36: 474557741371452167
+      spritesheet_dinogame_37: -2791234897482054395
+      spritesheet_dinogame_38: 4921877075818812844
+      spritesheet_dinogame_39: -7943292501629933193
+      spritesheet_dinogame_4: 5793311199437786019
+      spritesheet_dinogame_40: -8863136349681622168
+      spritesheet_dinogame_41: 4246590752573265566
+      spritesheet_dinogame_42: 7840612370847996028
+      spritesheet_dinogame_43: 1162451352989046088
+      spritesheet_dinogame_44: 940771389270315056
+      spritesheet_dinogame_45: -7420636483987257570
+      spritesheet_dinogame_46: -1045483374
+      spritesheet_dinogame_47: 188890331
+      spritesheet_dinogame_5: -2255422167696894573
+      spritesheet_dinogame_6: 1732008357371082036
+      spritesheet_dinogame_7: 5025174740913186501
+      spritesheet_dinogame_8: 1612603941854385700
+      spritesheet_dinogame_9: 6689313476510174285
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
