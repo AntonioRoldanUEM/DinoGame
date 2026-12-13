@@ -149,6 +149,39 @@ public class DinoGame : MonoBehaviour
                 puntuacionTexto.text = puntos.ToString("D6");
                 tiempoPuntos = 0;
             }
+
+
+            // DIFICULTAD
+
+            if (puntos > 2000)
+            {
+                velocidad = 9f;
+            }
+            else
+            {
+                if (puntos > 1500)
+                {
+                    velocidad = 8f;
+                }
+                else
+                {
+                    if (puntos > 1000)
+                    {
+                        velocidad = 7f;
+                    }
+                    else
+                    {
+                        if (puntos > 500)
+                        {
+                            velocidad = 6f;
+                        }
+                        else
+                        {
+                            velocidad = 5f;
+                        }
+                    }
+                }
+            }
         }
     }
 }
