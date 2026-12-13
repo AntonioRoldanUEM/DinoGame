@@ -1,6 +1,7 @@
 
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class DinoGame : MonoBehaviour
 {
@@ -9,7 +10,7 @@ public class DinoGame : MonoBehaviour
     public List<GameObject> cactus;
     public GameObject pterosaurio;
     public GameObject gameOverScreen;
-
+    public Text puntuacionTexto;
 
     public float tiempoEntreObstaculos = 2f;
     public float posicionCactusX = 12f;
@@ -22,8 +23,10 @@ public class DinoGame : MonoBehaviour
     public float salto = 7f;
     private float altura = 0;
     private float tiempo = 0;
+    private float tiempoPuntos = 0;
 
     public bool muerto = false;
+    public int puntos = 0;
 
     void Start()
     {
@@ -34,6 +37,9 @@ public class DinoGame : MonoBehaviour
         cosas = new List<GameObject>();
 
         gameOverScreen.SetActive(false);
+
+        puntos = 0;
+        puntuacionTexto.text = puntos.ToString("D6");
     }
 
     void Update()
@@ -130,6 +136,18 @@ public class DinoGame : MonoBehaviour
                 {
                     cosas.RemoveAt(i);
                 }
+            }
+
+
+            // PUNTUACION
+
+            tiempoPuntos += Time.deltaTime;
+
+            if (tiempoPuntos >= 0.1f)
+            {
+                puntos += 1;
+                puntuacionTexto.text = puntos.ToString("D6");
+                tiempoPuntos = 0;
             }
         }
     }
