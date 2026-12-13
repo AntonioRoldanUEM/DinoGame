@@ -869,9 +869,13 @@ MonoBehaviour:
   posicionCactusX: 12
   posicionCactusY: 0
   posicionPterosaurioX: 12
-  posicionPterosaurioY: 1
+  posicionPterosaurioY: 0.8
   velocidad: 5
   cosas: []
+  cajaNormal: {x: 0, y: 0}
+  cajaAgachado: {x: 0, y: 0}
+  posicionCajaNormal: {x: 0, y: 0}
+  posicionCajaAgachado: {x: 0, y: 0}
   salto: 7
   muerto: 0
   puntos: 0

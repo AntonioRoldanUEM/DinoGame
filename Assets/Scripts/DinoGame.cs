@@ -22,6 +22,8 @@ public class DinoGame : MonoBehaviour
     public float velocidad = 5f;
     public List<GameObject> cosas;
 
+    public Vector2 cajaNormal, cajaAgachado, posicionCajaNormal, posicionCajaAgachado;
+
     public float salto = 7f;
     private float altura = 0;
     private float tiempo = 0;
@@ -42,6 +44,13 @@ public class DinoGame : MonoBehaviour
 
         puntos = 0;
         puntuacionTexto.text = puntos.ToString("D6");
+
+        BoxCollider2D cajaDino = dino.GetComponent<BoxCollider2D>();
+        cajaNormal = cajaDino.size;
+        posicionCajaNormal = cajaDino.offset;
+
+        cajaAgachado = new Vector2(1.5f, 0.7f);
+        posicionCajaAgachado = new Vector2(0, -0.3f);
     }
 
     void Update()
@@ -66,6 +75,29 @@ public class DinoGame : MonoBehaviour
                         // Ya esta saltando
                     }
                 }
+            }
+
+
+            // AGACHARSE
+
+            if (Input.GetKey(KeyCode.S) || Input.GetKey(KeyCode.DownArrow))
+            {
+                if (dino.transform.position.y <= altura + 0.05f)
+                {
+                    BoxCollider2D cajaDino = dino.GetComponent<BoxCollider2D>();
+                    cajaDino.size = cajaAgachado;
+                    cajaDino.offset = posicionCajaAgachado;
+
+                    dino.GetComponent<Animator>().SetBool("duck", true);
+                }
+            }
+            else
+            {
+                BoxCollider2D cajaDino = dino.GetComponent<BoxCollider2D>();
+                cajaDino.size = cajaNormal;
+                cajaDino.offset = posicionCajaNormal;
+
+                dino.GetComponent<Animator>().SetBool("duck", false);
             }
 
 
