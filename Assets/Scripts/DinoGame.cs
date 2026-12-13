@@ -1,6 +1,7 @@
 
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class DinoGame : MonoBehaviour
@@ -10,6 +11,7 @@ public class DinoGame : MonoBehaviour
     public List<GameObject> cactus;
     public GameObject pterosaurio;
     public GameObject gameOverScreen;
+    public GameObject botonReiniciar;
     public Text puntuacionTexto;
 
     public float tiempoEntreObstaculos = 2f;
@@ -126,6 +128,15 @@ public class DinoGame : MonoBehaviour
                         gameOverScreen.SetActive(true);
 
                         dino.GetComponent<Animator>().SetBool("muerto", muerto);
+
+
+                        // CHATGPT DICE QUE ESTO FUNCIONA (?)
+
+                        botonReiniciar.GetComponent<Button>().onClick.AddListener(() =>
+                        {
+                            // REINICIO
+                            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+                        });
                     }
 
                     if (cosas[i].transform.position.x < -15f)
