@@ -352,6 +352,7 @@ GameObject:
   - component: {fileID: 1544773511}
   - component: {fileID: 1544773510}
   - component: {fileID: 1544773513}
+  - component: {fileID: 1544773514}
   m_Layer: 0
   m_Name: Dino
   m_TagString: Untagged
@@ -506,6 +507,21 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 5
+--- !u!114 &1544773514
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1544773509}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 556cca7be23f88541a22cac8296334e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DinoGame
+  dino: {fileID: 1544773509}
+  rb: {fileID: 1544773513}
+  salto: 7
 --- !u!1 &1591527552
 GameObject:
   m_ObjectHideFlags: 0
