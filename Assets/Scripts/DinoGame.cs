@@ -1,23 +1,39 @@
 
+using System.Collections.Generic;
 using UnityEngine;
 
 public class DinoGame : MonoBehaviour
 {
     public GameObject dino;
     public Rigidbody2D rb;
+    public List<GameObject> cactus;
+    public GameObject pterosaurio;
+
+    public float tiempoEntreObstaculos = 2f;
+    public float posicionCactusX = 12f;
+    public float posicionCactusY = 0f;
+    public float posicionPterosaurioX = 12f;
+    public float posicionPterosaurioY = 1f;
+    public float velocidad = 5f;
+    public List<GameObject> cosas;
 
     public float salto = 7f;
     private float altura = 0;
+    private float tiempo = 0;
 
     void Start()
     {
         rb = dino.GetComponent<Rigidbody2D>();
 
         altura = dino.transform.position.y;
+
+        cosas = new List<GameObject>();
     }
 
     void Update()
     {
+        // SALTO
+
         if (Input.GetKeyDown(KeyCode.Space))
         {
             if (dino.transform.position.y <= altura + 0.05f &&
@@ -33,6 +49,69 @@ public class DinoGame : MonoBehaviour
                 {
                     // Ya esta saltando
                 }
+            }
+        }
+
+
+        // OBSTACULOS
+
+        tiempo += Time.deltaTime;
+
+        if (tiempo >= tiempoEntreObstaculos)
+        {
+            int tipoDeObstaculo = Random.Range(0, 2);
+
+            if(tipoDeObstaculo == 0)
+            {
+                // Cactus
+
+                GameObject random = cactus[Random.Range(0, cactus.Count-1)];
+
+                GameObject nuevo = Instantiate(
+                    random,
+                    new Vector3(posicionCactusX, posicionCactusY, 0),
+                    Quaternion.identity
+                );
+
+                cosas.Add(nuevo);
+            }
+            else if (tipoDeObstaculo == 1)
+            {
+                //Pterosaurio
+
+                GameObject nuevo = Instantiate(
+                    pterosaurio,
+                    new Vector3(posicionPterosaurioX, posicionPterosaurioY, 0),
+                    Quaternion.identity
+                );
+
+                cosas.Add(nuevo);
+            }
+
+            tiempo = 0;
+            tiempoEntreObstaculos = Random.Range(1.5f, 3f);
+        }
+
+
+        // MOVIMIENTO OBSTACULOS 
+
+        for (int i = cosas.Count - 1; i >= 0; i--)
+        {
+            if (cosas[i] != null)
+            {
+                cosas[i].transform.Translate(
+                    Vector3.left * velocidad * Time.deltaTime
+                );
+
+                if (cosas[i].transform.position.x < -15f)
+                {
+                    Destroy(cosas[i]);
+                    cosas.RemoveAt(i);
+                }
+            }
+            else
+            {
+                cosas.RemoveAt(i);
             }
         }
     }
