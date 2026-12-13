@@ -21,6 +21,8 @@ public class DinoGame : MonoBehaviour
     private float altura = 0;
     private float tiempo = 0;
 
+    public bool muerto = false;
+
     void Start()
     {
         rb = dino.GetComponent<Rigidbody2D>();
@@ -32,86 +34,97 @@ public class DinoGame : MonoBehaviour
 
     void Update()
     {
-        // SALTO
-
-        if (Input.GetKeyDown(KeyCode.Space))
+        if(muerto == false)
         {
-            if (dino.transform.position.y <= altura + 0.05f &&
-                Mathf.Abs(rb.linearVelocity.y) < 0.1f)
+            // SALTO
+
+            if (Input.GetKeyDown(KeyCode.Space))
             {
-                // Saltar
-                rb.linearVelocity = new Vector2(
-                    rb.linearVelocity.x, salto);
-            }
-            else
-            {
-                if (dino.transform.position.y > altura + 0.05f)
+                if (dino.transform.position.y <= altura + 0.05f &&
+                    Mathf.Abs(rb.linearVelocity.y) < 0.1f)
                 {
-                    // Ya esta saltando
+                    // Saltar
+                    rb.linearVelocity = new Vector2(
+                        rb.linearVelocity.x, salto);
+                }
+                else
+                {
+                    if (dino.transform.position.y > altura + 0.05f)
+                    {
+                        // Ya esta saltando
+                    }
                 }
             }
-        }
 
 
-        // OBSTACULOS
+            // OBSTACULOS
 
-        tiempo += Time.deltaTime;
+            tiempo += Time.deltaTime;
 
-        if (tiempo >= tiempoEntreObstaculos)
-        {
-            int tipoDeObstaculo = Random.Range(0, 2);
-
-            if(tipoDeObstaculo == 0)
+            if (tiempo >= tiempoEntreObstaculos)
             {
-                // Cactus
+                int tipoDeObstaculo = Random.Range(0, 2);
 
-                GameObject random = cactus[Random.Range(0, cactus.Count-1)];
-
-                GameObject nuevo = Instantiate(
-                    random,
-                    new Vector3(posicionCactusX, posicionCactusY, 0),
-                    Quaternion.identity
-                );
-
-                cosas.Add(nuevo);
-            }
-            else if (tipoDeObstaculo == 1)
-            {
-                //Pterosaurio
-
-                GameObject nuevo = Instantiate(
-                    pterosaurio,
-                    new Vector3(posicionPterosaurioX, posicionPterosaurioY, 0),
-                    Quaternion.identity
-                );
-
-                cosas.Add(nuevo);
-            }
-
-            tiempo = 0;
-            tiempoEntreObstaculos = Random.Range(1.5f, 3f);
-        }
-
-
-        // MOVIMIENTO OBSTACULOS 
-
-        for (int i = cosas.Count - 1; i >= 0; i--)
-        {
-            if (cosas[i] != null)
-            {
-                cosas[i].transform.Translate(
-                    Vector3.left * velocidad * Time.deltaTime
-                );
-
-                if (cosas[i].transform.position.x < -15f)
+                if(tipoDeObstaculo == 0)
                 {
-                    Destroy(cosas[i]);
+                    // Cactus
+
+                    GameObject random = cactus[Random.Range(0, cactus.Count-1)];
+
+                    GameObject nuevo = Instantiate(
+                        random,
+                        new Vector3(posicionCactusX, posicionCactusY, 0),
+                        Quaternion.identity
+                    );
+
+                    cosas.Add(nuevo);
+                }
+                else if (tipoDeObstaculo == 1)
+                {
+                    //Pterosaurio
+
+                    GameObject nuevo = Instantiate(
+                        pterosaurio,
+                        new Vector3(posicionPterosaurioX, posicionPterosaurioY, 0),
+                        Quaternion.identity
+                    );
+
+                    cosas.Add(nuevo);
+                }
+
+                tiempo = 0;
+                tiempoEntreObstaculos = Random.Range(1.5f, 3f);
+            }
+
+
+            // MOVIMIENTO OBSTACULOS Y COLISIONES
+
+            for (int i = cosas.Count - 1; i >= 0; i--)
+            {
+                if (cosas[i] != null)
+                {
+                    cosas[i].transform.Translate(
+                        Vector3.left * velocidad * Time.deltaTime
+                    );
+
+                    // ¡FUNCIONA! ¡¡NO TOCAR!!
+
+                    if (dino.GetComponent<Collider2D>().bounds.Intersects(
+                        cosas[i].GetComponent<Collider2D>().bounds))
+                    {
+                        muerto = true;
+                    }
+
+                    if (cosas[i].transform.position.x < -15f)
+                    {
+                        Destroy(cosas[i]);
+                        cosas.RemoveAt(i);
+                    }
+                }
+                else
+                {
                     cosas.RemoveAt(i);
                 }
-            }
-            else
-            {
-                cosas.RemoveAt(i);
             }
         }
     }
