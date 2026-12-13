@@ -1,13 +1,23 @@
 
+using System.Collections.Generic;
 using UnityEngine;
 
 public class DinoGame : MonoBehaviour
 {
     public GameObject dino;
     public Rigidbody2D rb;
+    public List<GameObject> cactus;
+    public GameObject pterosaurio;
+
+    public float tiempoEntreObstaculos = 2f;
+    public float posicionCactusX = 12f;
+    public float posicionCactusY = 0f;
+    public float posicionPterosaurioX = 12f;
+    public float posicionPterosaurioY = 1f;
 
     public float salto = 7f;
     private float altura = 0;
+    private float tiempo = 0;
 
     void Start()
     {
@@ -18,6 +28,8 @@ public class DinoGame : MonoBehaviour
 
     void Update()
     {
+        // SALTO
+
         if (Input.GetKeyDown(KeyCode.Space))
         {
             if (dino.transform.position.y <= altura + 0.05f &&
@@ -34,6 +46,42 @@ public class DinoGame : MonoBehaviour
                     // Ya esta saltando
                 }
             }
+        }
+
+
+        // OBSTACULOS
+
+        tiempo += Time.deltaTime;
+
+        if (tiempo >= tiempoEntreObstaculos)
+        {
+            int tipoDeObstaculo = Random.Range(0, 2);
+
+            if(tipoDeObstaculo == 0)
+            {
+                // Cactus
+
+                GameObject random = cactus[Random.Range(0, cactus.Count-1)];
+
+                Instantiate(
+                    random,
+                    new Vector3(posicionCactusX, posicionCactusY, 0),
+                    Quaternion.identity
+                );
+            }
+            else if (tipoDeObstaculo == 1)
+            {
+                //Pterosaurio
+
+                Instantiate(
+                    pterosaurio,
+                    new Vector3(posicionPterosaurioX, posicionPterosaurioY, 0),
+                    Quaternion.identity
+                );
+            }
+
+            tiempo = 0;
+            tiempoEntreObstaculos = Random.Range(1.5f, 3f);
         }
     }
 }

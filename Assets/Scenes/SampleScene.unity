@@ -474,7 +474,7 @@ Transform:
   m_GameObject: {fileID: 1544773509}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5, y: 0, z: 0}
+  m_LocalPosition: {x: -5, y: 0.2, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -521,6 +521,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DinoGame
   dino: {fileID: 1544773509}
   rb: {fileID: 1544773513}
+  cactus:
+  - {fileID: 4232144852610808194, guid: 1fe4b47c1bc368547a8e78a461e22681, type: 3}
+  - {fileID: 7636501867379601216, guid: b6a6429b3c6c9b84aacbf5a9c2f61194, type: 3}
+  - {fileID: 4410378966794487150, guid: 9751a47e11b1f1c4aac9f3378871b715, type: 3}
+  pterosaurio: {fileID: 6297336035060655277, guid: 4fb4bbd2fa9f24444be727999a3a97e9, type: 3}
+  tiempoEntreObstaculos: 2
+  posicionCactusX: 12
+  posicionCactusY: 0
+  posicionPterosaurioX: 12
+  posicionPterosaurioY: 1
   salto: 7
 --- !u!1 &1591527552
 GameObject:
@@ -534,7 +544,7 @@ GameObject:
   - component: {fileID: 1591527553}
   - component: {fileID: 1591527555}
   m_Layer: 0
-  m_Name: Square
+  m_Name: Suelo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -608,7 +618,7 @@ Transform:
   m_GameObject: {fileID: 1591527552}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.9, z: 0}
+  m_LocalPosition: {x: 0, y: -0.7, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
