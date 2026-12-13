@@ -8,6 +8,8 @@ public class DinoGame : MonoBehaviour
     public Rigidbody2D rb;
     public List<GameObject> cactus;
     public GameObject pterosaurio;
+    public GameObject gameOverScreen;
+
 
     public float tiempoEntreObstaculos = 2f;
     public float posicionCactusX = 12f;
@@ -30,6 +32,8 @@ public class DinoGame : MonoBehaviour
         altura = dino.transform.position.y;
 
         cosas = new List<GameObject>();
+
+        gameOverScreen.SetActive(false);
     }
 
     void Update()
@@ -113,6 +117,7 @@ public class DinoGame : MonoBehaviour
                         cosas[i].GetComponent<Collider2D>().bounds))
                     {
                         muerto = true;
+                        gameOverScreen.SetActive(true);
                     }
 
                     if (cosas[i].transform.position.x < -15f)
