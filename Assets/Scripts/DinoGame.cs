@@ -22,6 +22,8 @@ public class DinoGame : MonoBehaviour
     public float velocidad = 5f;
     public List<GameObject> cosas;
 
+    public Vector2 cajaNormal, cajaAgachado, posicionCajaNormal, posicionCajaAgachado;
+
     public float salto = 7f;
     private float altura = 0;
     private float tiempo = 0;
@@ -29,6 +31,13 @@ public class DinoGame : MonoBehaviour
 
     public bool muerto = false;
     public int puntos = 0;
+
+    public Text recordTexto;
+    public int record;
+
+    public GameObject suelo1;
+    public GameObject suelo2;
+    public float anchoSuelo = 37.5f; // ME LO HA CHIVADO EL BOX COLLIDER
 
     void Start()
     {
@@ -42,6 +51,18 @@ public class DinoGame : MonoBehaviour
 
         puntos = 0;
         puntuacionTexto.text = puntos.ToString("D6");
+
+        BoxCollider2D cajaDino = dino.GetComponent<BoxCollider2D>();
+        cajaNormal = cajaDino.size;
+        posicionCajaNormal = cajaDino.offset;
+
+        cajaAgachado = new Vector2(1.5f, 0.7f);
+        posicionCajaAgachado = new Vector2(0, -0.3f);
+
+
+        // PUNTUACIÓN MÁS ALTA
+        record = PlayerPrefs.GetInt("HighScore", 0);
+        recordTexto.text = "HI:" + record.ToString("D6");
     }
 
     void Update()
@@ -66,6 +87,29 @@ public class DinoGame : MonoBehaviour
                         // Ya esta saltando
                     }
                 }
+            }
+
+
+            // AGACHARSE
+
+            if (Input.GetKey(KeyCode.S) || Input.GetKey(KeyCode.DownArrow))
+            {
+                if (dino.transform.position.y <= altura + 0.05f)
+                {
+                    BoxCollider2D cajaDino = dino.GetComponent<BoxCollider2D>();
+                    cajaDino.size = cajaAgachado;
+                    cajaDino.offset = posicionCajaAgachado;
+
+                    dino.GetComponent<Animator>().SetBool("duck", true);
+                }
+            }
+            else
+            {
+                BoxCollider2D cajaDino = dino.GetComponent<BoxCollider2D>();
+                cajaDino.size = cajaNormal;
+                cajaDino.offset = posicionCajaNormal;
+
+                dino.GetComponent<Animator>().SetBool("duck", false);
             }
 
 
@@ -128,6 +172,18 @@ public class DinoGame : MonoBehaviour
                         gameOverScreen.SetActive(true);
 
                         dino.GetComponent<Animator>().SetBool("muerto", muerto);
+
+
+                        // GUARDAR LA PUNTUACIÓN?
+
+                        if (puntos > record)
+                        {
+                            record = puntos;
+                            PlayerPrefs.SetInt("HighScore", record);
+                            PlayerPrefs.Save();
+                        }
+
+                        recordTexto.text = "HI:" + record.ToString("D6");
 
 
                         // CHATGPT DICE QUE ESTO FUNCIONA (?)
@@ -193,6 +249,37 @@ public class DinoGame : MonoBehaviour
                             velocidad = 5f;
                         }
                     }
+                }
+            }
+
+
+            // MOVIMIENTO DEL SUELO
+
+            suelo1.transform.Translate(
+                Vector3.left * velocidad * Time.deltaTime
+            );
+
+            suelo2.transform.Translate(
+                Vector3.left * velocidad * Time.deltaTime
+            );
+
+            if (suelo1.transform.position.x < -anchoSuelo)
+            {
+                suelo1.transform.position = new Vector3(
+                    suelo2.transform.position.x + anchoSuelo,
+                    suelo1.transform.position.y,
+                    suelo1.transform.position.z
+                );
+            }
+            else
+            {
+                if (suelo2.transform.position.x < -anchoSuelo)
+                {
+                    suelo2.transform.position = new Vector3(
+                        suelo1.transform.position.x + anchoSuelo,
+                        suelo2.transform.position.y,
+                        suelo2.transform.position.z
+                    );
                 }
             }
         }
