@@ -35,6 +35,10 @@ public class DinoGame : MonoBehaviour
     public Text recordTexto;
     public int record;
 
+    public GameObject suelo1;
+    public GameObject suelo2;
+    public float anchoSuelo = 37.5f; // ME LO HA CHIVADO EL BOX COLLIDER
+
     void Start()
     {
         rb = dino.GetComponent<Rigidbody2D>();
@@ -245,6 +249,37 @@ public class DinoGame : MonoBehaviour
                             velocidad = 5f;
                         }
                     }
+                }
+            }
+
+
+            // MOVIMIENTO DEL SUELO
+
+            suelo1.transform.Translate(
+                Vector3.left * velocidad * Time.deltaTime
+            );
+
+            suelo2.transform.Translate(
+                Vector3.left * velocidad * Time.deltaTime
+            );
+
+            if (suelo1.transform.position.x < -anchoSuelo)
+            {
+                suelo1.transform.position = new Vector3(
+                    suelo2.transform.position.x + anchoSuelo,
+                    suelo1.transform.position.y,
+                    suelo1.transform.position.z
+                );
+            }
+            else
+            {
+                if (suelo2.transform.position.x < -anchoSuelo)
+                {
+                    suelo2.transform.position = new Vector3(
+                        suelo1.transform.position.x + anchoSuelo,
+                        suelo2.transform.position.y,
+                        suelo2.transform.position.z
+                    );
                 }
             }
         }

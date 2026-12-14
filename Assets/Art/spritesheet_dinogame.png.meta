@@ -612,9 +612,9 @@ TextureImporter:
       name: spritesheet_dinogame_41
       rect:
         serializedVersion: 2
-        x: 1
+        x: 2
         y: 33
-        width: 1202
+        width: 1200
         height: 13
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
