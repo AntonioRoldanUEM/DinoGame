@@ -32,6 +32,9 @@ public class DinoGame : MonoBehaviour
     public bool muerto = false;
     public int puntos = 0;
 
+    public Text recordTexto;
+    public int record;
+
     void Start()
     {
         rb = dino.GetComponent<Rigidbody2D>();
@@ -51,6 +54,11 @@ public class DinoGame : MonoBehaviour
 
         cajaAgachado = new Vector2(1.5f, 0.7f);
         posicionCajaAgachado = new Vector2(0, -0.3f);
+
+
+        // PUNTUACIÓN MÁS ALTA
+        record = PlayerPrefs.GetInt("HighScore", 0);
+        recordTexto.text = "HI:" + record.ToString("D6");
     }
 
     void Update()
@@ -160,6 +168,18 @@ public class DinoGame : MonoBehaviour
                         gameOverScreen.SetActive(true);
 
                         dino.GetComponent<Animator>().SetBool("muerto", muerto);
+
+
+                        // GUARDAR LA PUNTUACIÓN?
+
+                        if (puntos > record)
+                        {
+                            record = puntos;
+                            PlayerPrefs.SetInt("HighScore", record);
+                            PlayerPrefs.Save();
+                        }
+
+                        recordTexto.text = "HI:" + record.ToString("D6");
 
 
                         // CHATGPT DICE QUE ESTO FUNCIONA (?)
